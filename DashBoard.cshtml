@@ -1,0 +1,12 @@
+﻿@model RahulLogin.Models.User
+@{
+    ViewBag.Title = "DashBoard";
+}
+
+<h2>DashBoard</h2>
+
+<h2>Welcome @Session["Username"]</h2>
+
+<p>This is a protected page</p>
+
+@Html.ActionLink("Logout", "Logout")
